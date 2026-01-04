@@ -1,0 +1,9 @@
+{
+    "target": "localhost",
+    "scan_time": "2026-01-03 20:02:05",
+    "vulnerabilities": [],
+    "open_ports": [],
+    "services": [],
+    "risk_score": 0,
+    "risk_level": "LOW"
+}

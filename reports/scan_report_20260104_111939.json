@@ -1,0 +1,59 @@
+{
+    "target": "localhost",
+    "scan_time": "2026-01-04 11:18:18",
+    "vulnerabilities": [
+        {
+            "type": "SQL Injection (Form)",
+            "severity": "CRITICAL",
+            "url": "http://localhost:5000",
+            "method": "POST",
+            "description": "Form appears vulnerable to SQL injection"
+        },
+        {
+            "type": "Cross-Site Scripting (XSS)",
+            "severity": "HIGH",
+            "url": "http://localhost:5000",
+            "payload": "<script>alert('XSS')</script>",
+            "description": "XSS payload reflected in response without sanitization"
+        },
+        {
+            "type": "Missing Security Header",
+            "severity": "MEDIUM",
+            "header": "X-Frame-Options",
+            "description": "Missing X-Frame-Options - Protects against clickjacking"
+        },
+        {
+            "type": "Missing Security Header",
+            "severity": "MEDIUM",
+            "header": "X-Content-Type-Options",
+            "description": "Missing X-Content-Type-Options - Prevents MIME sniffing"
+        },
+        {
+            "type": "Missing Security Header",
+            "severity": "MEDIUM",
+            "header": "X-XSS-Protection",
+            "description": "Missing X-XSS-Protection - Enables XSS filter"
+        },
+        {
+            "type": "Missing Security Header",
+            "severity": "MEDIUM",
+            "header": "Strict-Transport-Security",
+            "description": "Missing Strict-Transport-Security - Enforces HTTPS"
+        },
+        {
+            "type": "Missing Security Header",
+            "severity": "MEDIUM",
+            "header": "Content-Security-Policy",
+            "description": "Missing Content-Security-Policy - Controls resource loading"
+        },
+        {
+            "type": "Information Disclosure",
+            "severity": "LOW",
+            "description": "Server header reveals version information: Werkzeug/3.1.4 Python/3.13.3"
+        }
+    ],
+    "open_ports": [],
+    "services": [],
+    "risk_score": 39,
+    "risk_level": "CRITICAL"
+}
